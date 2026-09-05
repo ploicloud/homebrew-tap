@@ -5,13 +5,13 @@
 class Ploicloud < Formula
   desc "Command line interface for Ploi Cloud"
   homepage "https://ploi.cloud"
-  version "0.0.4"
+  version "0.0.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ploicloud/cli/releases/download/v0.0.4/ploicloud_0.0.4_darwin_amd64.tar.gz"
-      sha256 "88120053dc765102ce5f414e65f7a5144e21a7e9bebb06af031a9eab8d56be9a"
+      url "https://github.com/ploicloud/cli/releases/download/v0.0.5/ploicloud_0.0.5_darwin_amd64.tar.gz"
+      sha256 "46e6d197582f0a80d8e9c588fb2e79298035c49bae031310db4b3627d51c4a5b"
 
       define_method(:install) do
         bin.install "ploicloud"
@@ -19,8 +19,8 @@ class Ploicloud < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ploicloud/cli/releases/download/v0.0.4/ploicloud_0.0.4_darwin_arm64.tar.gz"
-      sha256 "3ff6e2766ce74be7e48cf50efa22d12c27e674f17b5f9685833b7a048ed93d22"
+      url "https://github.com/ploicloud/cli/releases/download/v0.0.5/ploicloud_0.0.5_darwin_arm64.tar.gz"
+      sha256 "f65697440e6d01bd98fee25440324e9822a30babcc57ed6ff6ab6d0f3a44da8b"
 
       define_method(:install) do
         bin.install "ploicloud"
@@ -31,16 +31,16 @@ class Ploicloud < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ploicloud/cli/releases/download/v0.0.4/ploicloud_0.0.4_linux_amd64.tar.gz"
-      sha256 "e9fbbf8731c93d47c43127573f767bbfa43a3a4c595c34e83780f3874ee1c554"
+      url "https://github.com/ploicloud/cli/releases/download/v0.0.5/ploicloud_0.0.5_linux_amd64.tar.gz"
+      sha256 "2d5b2d09a40c1e5fd27751c1d79e15dc302c91401ca9cd5b613cdd705fb5081c"
       define_method(:install) do
         bin.install "ploicloud"
         bin.install "pcctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ploicloud/cli/releases/download/v0.0.4/ploicloud_0.0.4_linux_arm64.tar.gz"
-      sha256 "698615d7e843df634bf845938d2a495a56677ea4b7e617acba7a9b603c41fe00"
+      url "https://github.com/ploicloud/cli/releases/download/v0.0.5/ploicloud_0.0.5_linux_arm64.tar.gz"
+      sha256 "2e92565ba269228bce130eaf8ff305cc651f3db645faba48e508b18f971d95f3"
       define_method(:install) do
         bin.install "ploicloud"
         bin.install "pcctl"
